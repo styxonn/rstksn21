@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:54:58.633662Z",
-  "total_items": 263,
+  "generated_at": "2026-12-29T10:31:59.474074Z",
+  "total_items": 246,
   "categories": {
     "movies_tv_tips": "TV tipy pro dnešní den",
     "movies_new": "🎬 Filmy - Novinky",
@@ -17,26 +17,6 @@
     "tv_popular": "Seriály - Populární"
   },
   "items": [
-    {
-      "id": 1396,
-      "media_type": "tv",
-      "title": "Perníkový táta",
-      "original_title": "Breaking Bad",
-      "year": 2008,
-      "overview": "Co se stane, když u středoškolského oceňovaného učitele chemie diagnostikují rakovinu plic v pokročilém stádiu? Dá se na kriminální dráhu jako drogový dealer, aby stihl vydělat co nejvíce peněz pro svou těhotnou ženu...",
-      "vote_average": 9.0,
-      "poster_path": "/ewxZ6LAr1g5Uosgi3wiKqxcfmbP.jpg",
-      "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
-      "genres": [
-        "Drama",
-        "Krimi"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
     {
       "id": 980431,
       "media_type": "movie",
@@ -152,26 +132,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 247718,
-      "media_type": "tv",
-      "title": "Země gangů",
-      "original_title": "MobLand",
-      "year": 2025,
-      "overview": "Harriganové a Stevensonové, dvě znepřátelené londýnské zločinecké rodiny, se střetávají v bitvě „zabij, nebo budeš zabit“, která hrozí rozvrátit impéria a zničit životy. V křížové palbě se ocitne Harry Da Souza, pouliční chytrák, který je stejně nebezpečný jako pohledný a který moc dobře ví, kde leží loajalita, když se střetnou protichůdné síly. Jakmile se království postaví proti království, hranice budou překročeny - a jedinou záchranou je záruka sázky na život: rodina nade vše.",
-      "vote_average": 8.7,
-      "poster_path": "/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-      "backdrop_path": "/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "genres": [
-        "Krimi",
-        "Drama"
-      ],
-      "categories": [
-        "tv_trending"
-      ],
-      "quality": "4K CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 250307,
       "media_type": "tv",
       "title": "Urgent",
@@ -248,48 +208,29 @@
         "Mysteriózní"
       ],
       "categories": [
-        "tv_trending",
-        "tv_popular"
+        "tv_trending"
       ],
       "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
-      "id": 2316,
-      "media_type": "tv",
-      "title": "Kancl",
-      "original_title": "The Office",
-      "year": 2005,
-      "overview": "Famózní komediální seriál o každodenním soužití nespokojených zaměstnanců v kanceláři společnosti Dunder Mifflin, které šéfuje zmatený Michael Scott.",
-      "vote_average": 8.6,
-      "poster_path": "/sg0HWHg7B5imnMHBul8neYfeBEU.jpg",
-      "backdrop_path": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+      "id": 936075,
+      "media_type": "movie",
+      "title": "Michael",
+      "original_title": "Michael",
+      "year": 2026,
+      "overview": "Michael podrobně mapuje kariéru budoucího Krále popu od jeho prvních kroků v rodinné skupině Jackson Five, kde od začátku prokazoval největší talent, i když byl nejmladším členem kapely. Stále populárnější skupinu vede pevnou rukou jeho táta Joe, možná až příliš pevnou pro křehkého Michaela. Když se o Jackson Five začnou zajímat hudební producenti, všichni si okamžitě uvědomí, že Michael je nejcennějším členem skupiny. Ti nejodvážnější z nich dokonce začínají mluvit o tom, jak by jeho kariéře prospělo, kdyby se vydal na sólovou dráhu. Joe, despotický otec a tvrdý manažer v jedné osobě, o tom samozřejmě nechce ani slyšet. Michael však touží jít vlastní cestou. A tak nad Jacksonovými zavládne klid před bouří, ze které se zrodí hudební legenda a některé z nejlepších písní v historii populární hudby.",
+      "vote_average": 8.5,
+      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
       "genres": [
-        "Komedie"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 1408,
-      "media_type": "tv",
-      "title": "Dr. House",
-      "original_title": "House",
-      "year": 2004,
-      "overview": "Dr. House je o holi chodící doktor, který nesnáší pláště. Prodělal svalovou mrtvici, po které prožívá nesnesitelné bolesti. Velice často užívá vicodin, který má jeho bolavou nohu zklidnit. Tento lék je ale velice návykový a House si na něj vytvořil závislost. Používá často nevybíravé a ne příliš standardní metody a často se v diagnóze mýlí. Jeho omyly ale nemají fatální důsledek a většinou vedou k pozdějšímu úplnému vyléčení.",
-      "vote_average": 8.6,
-      "poster_path": "/WZLiPbT27ms9oKV58UpoDWFYpq.jpg",
-      "backdrop_path": "/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-      "genres": [
+        "Hudební",
         "Drama"
       ],
       "categories": [
-        "tv_popular"
+        "movies_trending"
       ],
-      "quality": "1080p CZ",
+      "quality": "CZ",
       "has_cz_dubbing": true
     },
     {
@@ -308,6 +249,7 @@
         "Sci-Fi a Fantasy"
       ],
       "categories": [
+        "tv_trending",
         "tv_popular"
       ],
       "quality": "CZ",
@@ -352,6 +294,7 @@
         "Komedie"
       ],
       "categories": [
+        "tv_trending",
         "tv_popular"
       ],
       "quality": "CZ",
@@ -579,25 +522,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 429,
-      "media_type": "movie",
-      "title": "Hodný, zlý a ošklivý",
-      "original_title": "Il buono, il brutto, il cattivo",
-      "year": 1966,
-      "overview": "Stačí pouze na okamžik odejít od umírajícího muže, který chce přinést vodu, aby neumřel žízní, a on prozradí tajemství, kam ukryl krabici plnou zlata, vašemu soupeři. Měl jste ho sice v hrsti, ale nezbývá, než ho nechat žít a hledat hřbitov s pokladem společně. Padnete-li do vojenského zajetí, což se během války Severu proti Jihu stane jednoduše, vstupuje do hry třetí pistolník. Žádný z mužů, toužících po jednom pokladu, tak nepřichází o naději. Alespoň do souboje, podaří-li se zlato najít.",
-      "vote_average": 8.5,
-      "poster_path": "/60C6JWn1xMjop4x26myPR54bepc.jpg",
-      "backdrop_path": "/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
-      "genres": [
-        "Western"
-      ],
-      "categories": [
-        "movies_online"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 969681,
       "media_type": "movie",
       "title": "Spider-Man: Zbrusu nový den",
@@ -621,28 +545,6 @@
         "movies_scifi"
       ],
       "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 1419406,
-      "media_type": "movie",
-      "title": "Hrana stínu",
-      "original_title": "捕风追影",
-      "year": 2025,
-      "overview": "Wong Tak-chung je bývalý expert na sledování z Jednotných policejních sil Macaa. Když si skupina mazaných zlodějů už dlouho zahrává s místními úřady, je Chung znovu povolán do služby. Tentokrát má spojit síly s mladými elitními detektivy, aby pomohl gang zastavit. Začíná napínavá hra na kočku a myš, kde se rozhoří souboj mozků mezi policejními silami a zločinci.",
-      "vote_average": 8.4,
-      "poster_path": "/o25Tk1FYQi2BLk0OEAvx2h69QvB.jpg",
-      "backdrop_path": "/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
-      "genres": [
-        "Akční",
-        "Krimi",
-        "Drama",
-        "Thriller"
-      ],
-      "categories": [
-        "movies_thriller"
-      ],
-      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -864,25 +766,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1668,
-      "media_type": "tv",
-      "title": "Přátelé",
-      "original_title": "Friends",
-      "year": 1994,
-      "overview": "Chytrá a sofistikovaná komedie nabízí veselý pohled na úzkosti a absurdity přátelství, kariér a randění šestice blízkých přátel žijících v New Yorku.",
-      "vote_average": 8.4,
-      "poster_path": "/2l2A2LYLlqDDUoGuv1s7NYWXgpZ.jpg",
-      "backdrop_path": "/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "genres": [
-        "Komedie"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 539,
       "media_type": "movie",
       "title": "Psycho",
@@ -899,6 +782,29 @@
       ],
       "categories": [
         "movies_horror"
+      ],
+      "quality": "1080p CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1419406,
+      "media_type": "movie",
+      "title": "Hrana stínu",
+      "original_title": "捕风追影",
+      "year": 2025,
+      "overview": "Wong Tak-chung je bývalý expert na sledování z Jednotných policejních sil Macaa. Když si skupina mazaných zlodějů už dlouho zahrává s místními úřady, je Chung znovu povolán do služby. Tentokrát má spojit síly s mladými elitními detektivy, aby pomohl gang zastavit. Začíná napínavá hra na kočku a myš, kde se rozhoří souboj mozků mezi policejními silami a zločinci.",
+      "vote_average": 8.3,
+      "poster_path": "/o25Tk1FYQi2BLk0OEAvx2h69QvB.jpg",
+      "backdrop_path": "/4BtL2vvEufDXDP4u6xQjjQ1Y2aT.jpg",
+      "genres": [
+        "Akční",
+        "Krimi",
+        "Drama",
+        "Thriller"
+      ],
+      "categories": [
+        "movies_action",
+        "movies_thriller"
       ],
       "quality": "1080p CZ",
       "has_cz_dubbing": true
@@ -1084,7 +990,7 @@
       "year": 2026,
       "overview": "Poté, co jejího malého bratra unese hejno vran, vydává se paličatá Prue za jeho záchranou do neprostupné divočiny kousek za Portlandem. Spolu s neohrabaným, ale odvážným spolužákem Curtisem proniká do tajemného světa strážných orlů, divokých válečníků a mytických bytostí. Malý Mac se stal součástí plánů zlověstné královny, která kuje plány na zničení celého lesa. Aby se jí Prue dokázala postavit a svého brášku zachránit, musí v sobě najít sílu, o které neměla ani tušení. Ve hře není jen jeden lidský život, ale i osud celé země.",
       "vote_average": 8.2,
-      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "poster_path": "/lrMIbjvJbZJhHG3jDU2aSvALdsY.jpg",
       "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
       "genres": [
         "Animovaný",
@@ -1120,6 +1026,7 @@
       ],
       "categories": [
         "movies_trending",
+        "movies_popular",
         "movies_online",
         "movies_comedy",
         "movies_animation"
@@ -1239,47 +1146,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 290098,
-      "media_type": "movie",
-      "title": "Komorná",
-      "original_title": "아가씨",
-      "year": 2016,
-      "overview": "Šlechtična Hideko žije v ústraní na venkovském panství se svým strýcem a poručníkem. Chlípný strýc vychovává Hideko přísnou rukou a čeká, až dospěje, aby si ji mohl vzít a zmocnit se jejího bohatství. V domě se však objevuje podvodník, který zosnuje příchod mladé komorné Sookee, ve skutečnosti chudé kapsářky, která mu má pomoci nebohou Hideko svést. Dobře promyšlený plán ale začíná hatit vášeň, která mezi dvěma dívkami zahoří. Brzy navíc přestává být jasné, kdo koho ve skutečnosti podvádí.",
-      "vote_average": 8.2,
-      "poster_path": "/tAmQw6xSOTxoVu3UXKzptGi1XRZ.jpg",
-      "backdrop_path": "/eUKJrORgXWAMFoBwTqJgwqSFprs.jpg",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Romantický"
-      ],
-      "categories": [
-        "movies_thriller"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 34307,
-      "media_type": "tv",
-      "title": "Hříšníci",
-      "original_title": "Shameless",
-      "year": 2011,
-      "overview": "Příběhy sourozenců, které jejich rodiče prakticky opustili a jim nezbývá nic jiného, než se zkusit protlouct životem sami. Přestože si to nechtějí přiznat, pomoc potřebují a naleznou ji díky Steveovi, který se zamiloval do Fiony, což je nejstarší ze sourozenců. Rodinný život není nudou, ať už jde o bláznivé děti, sousedy pornoherce nebo otce neotce.",
-      "vote_average": 8.2,
-      "poster_path": "/rOpqX10EZDFRpHbHjlDlgJfZvsR.jpg",
-      "backdrop_path": "/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
-      "genres": [
-        "Drama",
-        "Komedie"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 11324,
       "media_type": "movie",
       "title": "Prokletý ostrov",
@@ -1340,47 +1206,6 @@
         "movies_scifi"
       ],
       "quality": "4K CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 1405,
-      "media_type": "tv",
-      "title": "Dexter",
-      "original_title": "Dexter",
-      "year": 2006,
-      "overview": "Dexter Morgan vede dvojí život. Přes den pomáhá miamské policii dopadat vrahy. Ty, kteří uniknou spravedlnosti, si nechává pro sebe.",
-      "vote_average": 8.2,
-      "poster_path": "/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "backdrop_path": "/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
-      "genres": [
-        "Krimi",
-        "Drama",
-        "Mysteriózní"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "SD CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 77,
-      "media_type": "movie",
-      "title": "Memento",
-      "original_title": "Memento",
-      "year": 2000,
-      "overview": "Začne to fotografií a vzkazem na ní: \"Zab ho!\" A od té chvíle se odvíjí tajemný a drsný příběh Leonarda. Jeho žena byla napadena, zavražděna a on si skoro nic nepamatuje. Jeho krátkodobá paměť je pryč. Leonard se ale musí pomstít. Okamžitě jde po vrahovi. Aby nějak kompenzoval výpadky paměti, všechno si fotí, cvaká spouští na svém Polaroidu jako blázen a podstatná fakta si nechává tetovat na tělo. Story je vyprávěna zvláštním způsobem. Každá důležitá filmová scéna končí tam, kde předchozí začala, a tak musíme být pozorní, abychom ten zvláštní propletenec dějů a potkávajících se postav dobře vnímali. K hlavnímu hrdinovi se přidávají další - ukecaný Teddy a barmanka Natalie. Všichni jsou s vraždou nějak propojeni. Ale pořád se nám do mysli vnucuje klíčová otázka: Je skutečně vrahem John G, jehož jméno má Leonard vytetováno na prsou?",
-      "vote_average": 8.2,
-      "poster_path": "/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
-      "backdrop_path": "/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
-      "genres": [
-        "Mysteriózní",
-        "Thriller"
-      ],
-      "categories": [
-        "movies_thriller"
-      ],
-      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -1510,29 +1335,6 @@
       "has_cz_dubbing": false
     },
     {
-      "id": 1286656,
-      "media_type": "movie",
-      "title": "Já, Rocky",
-      "original_title": "I Play Rocky",
-      "year": 2026,
-      "overview": "Neúspěšný herec s částečně ochrnutým obličejem a vadou řeči napíše scénář, o který má zájem velké filmové studio, on však odmítá jej prodat, pokud nebude moci hrát hlavní roli. Odmítne nabídku, která by mu přinesla jmění, a místo toho pracuje za almužnu, aby se film natočil s ním v hlavní roli.",
-      "vote_average": 8.1,
-      "poster_path": "/mv35xhHJBQb4KCd90i1NBvtU9NC.jpg",
-      "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "genres": [
-        "Drama",
-        "Historický"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_online"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
       "id": 1339713,
       "media_type": "movie",
       "title": "Posedlost",
@@ -1554,6 +1356,31 @@
         "movies_horror"
       ],
       "quality": "CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1327819,
+      "media_type": "movie",
+      "title": "Na skok do divočiny",
+      "original_title": "Hoppers",
+      "year": 2026,
+      "overview": "Nová animovaná akční komedie představuje milovnici zvířat Mabel, která se chopí příležitosti – nebo vlastně skočí – vyzkoušet novou technologii, která jí umožňuje komunikovat se zvířaty novým vzrušujícím způsobem.",
+      "vote_average": 8.1,
+      "poster_path": "/iPIN0SZCyCHO0y6920HmTYfRgB8.jpg",
+      "backdrop_path": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Komedie",
+        "Rodinný",
+        "Sci-Fi"
+      ],
+      "categories": [
+        "movies_comedy",
+        "movies_scifi",
+        "movies_animation"
+      ],
+      "quality": "4K CZ",
       "has_cz_dubbing": true
     },
     {
@@ -1580,29 +1407,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1327819,
-      "media_type": "movie",
-      "title": "Na skok do divočiny",
-      "original_title": "Hoppers",
-      "year": 2026,
-      "overview": "Nová animovaná akční komedie představuje milovnici zvířat Mabel, která se chopí příležitosti – nebo vlastně skočí – vyzkoušet novou technologii, která jí umožňuje komunikovat se zvířaty novým vzrušujícím způsobem.",
-      "vote_average": 8.1,
-      "poster_path": "/iPIN0SZCyCHO0y6920HmTYfRgB8.jpg",
-      "backdrop_path": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-      "genres": [
-        "Animovaný",
-        "Dobrodružný",
-        "Komedie",
-        "Rodinný",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "movies_animation"
-      ],
-      "quality": "4K CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 291507,
       "media_type": "tv",
       "title": "Tělo",
@@ -1623,25 +1427,24 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 326247,
+      "id": 95350,
       "media_type": "tv",
-      "title": "Fool Night",
-      "original_title": "フールナイト",
+      "title": "Lanterns",
+      "original_title": "Lanterns",
       "year": 2026,
-      "overview": "V budoucnosti, kde nesvítí Slunce, se lidi změní v rostliny, aby vyráběli kyslík. Zoufalý mladík, co takovou proměnou prochází, odhalí spiknutí, které má hodně hluboké kořeny.",
+      "overview": "Sledujeme nového rekruta Johna Stewarta a legendu Lanternů Hala Jordana, dva intergalaktické policisty, kteří jsou vtaženi do temné pozemské záhady a vyšetřují vraždu v srdci Ameriky.",
       "vote_average": 8.1,
-      "poster_path": "/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "backdrop_path": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "poster_path": "/23JHczmoLS41U760uaBNKZ3mLst.jpg",
+      "backdrop_path": "/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
       "genres": [
-        "Animovaný",
         "Drama",
-        "Sci-Fi a Fantasy",
-        "Mysteriózní"
+        "Mysteriózní",
+        "Sci-Fi a Fantasy"
       ],
       "categories": [
         "tv_trending"
       ],
-      "quality": "CZ",
+      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -1775,27 +1578,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 8392,
-      "media_type": "movie",
-      "title": "Můj soused Totoro",
-      "original_title": "となりのトトロ",
-      "year": 1988,
-      "overview": "Satsuke a její malá sestřička Mei se společně s tatínkem stěhují do nového domu na venkově. Jejich maminka je v nemocnici, tatínek má hodně práce, a tak oběma zůstává spousta času na seznamování se s novým domovem. Brzy poznají, že dům a jeho okolí  jsou obývány nejrůznějšími kouzelnými bytostmi. Díky zvědavé Mei narazí na dobráckého lesního ducha Totora, se kterým za krátko zažijí nejedno úžasné dobrodružství.",
-      "vote_average": 8.1,
-      "poster_path": "/aCA67jHLItGvAq9RsweARnc40s3.jpg",
-      "backdrop_path": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
-      "genres": [
-        "Fantasy",
-        "Animovaný",
-        "Rodinný"
-      ],
-      "categories": [
-        "movies_animation"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 1091,
       "media_type": "movie",
       "title": "Věc",
@@ -1882,7 +1664,6 @@
         "Rodinný"
       ],
       "categories": [
-        "movies_comedy",
         "movies_animation"
       ],
       "quality": "4K CZ",
@@ -1931,6 +1712,26 @@
         "movies_animation"
       ],
       "quality": "1080p CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 120467,
+      "media_type": "movie",
+      "title": "Grandhotel Budapešť",
+      "original_title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "overview": "Pan Gustave je legendou mezi hotelovými zaměstnanci. V bezčasí mezi dvěma světovými válkami, v bohem zapomenuté zemi, kde toho nepříliš funguje, je luxusní Grandhotel Budapešť oázou spolehlivosti, již zosobňuje právě tento šéf hotelového personálu. Přání svých hostů plní pan Gustave, ještě než jsou vyřčena, a většinu z nich navíc zcela nezištně miluje, a to i ve fyzickém slova smyslu. Když mu jedna taková vděčná zákaznice odkáže mimořádně vzácný obraz a vzápětí navěky zavře oči (ne zcela dobrovolně), nejenže náhle závratně zbohatne, ale navíc se stane trnem v oku naštvaných pozůstalých, terčem nájemného vraha a hračkou v rukou místní policie. Ve všech těchto nevděčných rolích mu pomáhá obstát jeho osobní šarm a mladý pikolík Zero Moustafa, z něhož chce vychovat svého nástupce.",
+      "vote_average": 8.0,
+      "poster_path": "/vuanO9HGCCllmOpTemtSguLevnq.jpg",
+      "backdrop_path": "/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "categories": [
+        "movies_comedy"
+      ],
+      "quality": "4K CZ",
       "has_cz_dubbing": true
     },
     {
@@ -1993,6 +1794,7 @@
         "Dobrodružný"
       ],
       "categories": [
+        "movies_comedy",
         "movies_animation"
       ],
       "quality": "1080p CZ",
@@ -2035,6 +1837,28 @@
         "Animovaný",
         "Akční a dobrodružný",
         "Sci-Fi a Fantasy"
+      ],
+      "categories": [
+        "tv_popular"
+      ],
+      "quality": "HD",
+      "has_cz_dubbing": false
+    },
+    {
+      "id": 30983,
+      "media_type": "tv",
+      "title": "Detektiv Conan",
+      "original_title": "名探偵コナン",
+      "year": 1996,
+      "overview": "Sledujeme osudy 17letého velice nadaného detektiva Shinichiho Kuda, který již na střední škole řeší případy, se kterými si neví rady ani policisté. Ale jen do doby, než ho při vyšetřování jednoho případu pachatel donutí spolknout jed APTX 4869. Shinichi sice neumře, ale jed způsobí, že se promění v 7leté dítě. Aby neprozradil, že je stále naživu, začne se vydávat za Conana Edogawu a snaží se přijít na to, jaká organizace vyrobila jed, který může za jeho omlazení. Žije u Kogoroua Mouriho, ne moc kvalitního detektiva, kterému Edogawa pomáhá bez Mouriho vědomí řešit případy spolu s jeho dcerou, která je zamilovaná do Shinichiho Kudoa.",
+      "vote_average": 8.0,
+      "poster_path": "/gW14n6xxONXrya8CIDhRe5Ada7U.jpg",
+      "backdrop_path": "/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
+      "genres": [
+        "Animovaný",
+        "Krimi",
+        "Mysteriózní",
+        "Komedie"
       ],
       "categories": [
         "tv_popular"
@@ -2171,11 +1995,36 @@
       ],
       "categories": [
         "movies_new",
+        "movies_trending",
         "movies_popular",
         "movies_online",
         "movies_thriller"
       ],
       "quality": "1080p",
+      "has_cz_dubbing": false
+    },
+    {
+      "id": 1389765,
+      "media_type": "movie",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "year": 2026,
+      "overview": "Batman leží na zemi, poražen zlotřilým géniem Baneem. Bruce Wayne je ochrnutý od pasu dolů a nemůže dál působit jako Batman, a tak je třeba vybrat nového nástupce, který bude bránit Gotham City. Jean-Paul Valley, muž známý také jako Azrael, musí převzít roli Batmana. Budou však jeho násilnější metody stačit k tomu, aby zastavily Banea?",
+      "vote_average": 7.9,
+      "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+      "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "genres": [
+        "Animovaný",
+        "Akční",
+        "Dobrodružný"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_trending",
+        "movies_action",
+        "movies_animation"
+      ],
+      "quality": "4K",
       "has_cz_dubbing": false
     },
     {
@@ -2333,25 +2182,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1421,
-      "media_type": "tv",
-      "title": "Taková moderní rodinka",
-      "original_title": "Modern Family",
-      "year": 2009,
-      "overview": "Seriál o rodinných klanech Pritchettových, Dunphyových a Tuckerových – úžasně velké pomíchané rodině, jež nabízí otevřený a často komický pohled na občas vřelé a jindy zapeklité vztahy uvnitř moderní rodiny.",
-      "vote_average": 7.9,
-      "poster_path": "/lNOg5CzTT6wfTpuLzFzFUFQiJJ9.jpg",
-      "backdrop_path": "/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
-      "genres": [
-        "Komedie"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 2062,
       "media_type": "movie",
       "title": "Ratatouille",
@@ -2374,27 +2204,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 693,
-      "media_type": "tv",
-      "title": "Zoufalé manželky",
-      "original_title": "Desperate Housewives",
-      "year": 2004,
-      "overview": "Zoufalé manželky je americký komediální seriál společnosti ABC. V roce 2005 a 2006 Zoufalé manželky vyhrály Zlaté glóby v kategorii “Nejlepší Tv seriál – muzikál nebo komedie\" a v roce 2005 vyhrála Teri Hatcher Zlatý glóbus jako “nejlepší hlavní představitelka”.\n\nSeriál se odehrává v ulici Wisteria Lane, na předměstí fiktivního amerického města Fairview v Eagle State. Přináší humorný pohled na předměstí, kde intimní životy žen v domácnosti nejsou vždy takové, jaké se zdají na první pohled.\n\nPilotní díl byl odvysílán 3. října 2004 v USA a sledovalo ho 23 milionů diváků. Poslední díl seriálu byl odvysílán 13. května 2012.",
-      "vote_average": 7.9,
-      "poster_path": "/4qeI51jDzH81PpUUNaJCBrfm7f6.jpg",
-      "backdrop_path": "/hW9NOFs8xUevb90KQYHhbifp9Po.jpg",
-      "genres": [
-        "Mysteriózní",
-        "Drama",
-        "Komedie"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 671,
       "media_type": "movie",
       "title": "Harry Potter a Kámen mudrců",
@@ -2403,7 +2212,7 @@
       "overview": "Harry Potter se v den svých jedenáctých narozenin dozvídá, že je osiřelým synem dvou velkých kouzelníků a sám má magické schopnosti. Na Škole čar a kouzel v Bradavicích se Harry mimo jiné naučí hrát famfrpál na létajícím koštěti a sehraje vzrušující šachovou partii s živými figurami, aby se mohl postavit Tomu, jehož jméno se nesmí vyslovit, který je odhodlán ho zahubit.",
       "vote_average": 7.9,
       "poster_path": "/2EpqAuG2ES1GCSx6Ggbi9RL5c53.jpg",
-      "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "backdrop_path": "/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
       "genres": [
         "Dobrodružný",
         "Fantasy"
@@ -2436,6 +2245,26 @@
         "movies_animation"
       ],
       "quality": "1080p CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 597,
+      "media_type": "movie",
+      "title": "Titanic",
+      "original_title": "Titanic",
+      "year": 1997,
+      "overview": "Byl obrovský a luxusní. Lidé o něm ve své pýše říkali, že je nepotopitelný. Když vyplouval Titanic na svou první plavbu, byli na jeho palubě také chudý Jack a bohatá Rose. On vyhrál lístek v pokeru, ona měla pronajato jedno z nejluxusnějších apartmá. Prožili spolu nejkrásnější chvíle života a slíbili si, že už se nikdy nerozejdou - až do oné osudné noci, kdy pýcha lidstva narazila v Severním moři do ledovce, který Titanic neúprosně poslal ke dnu. Krásná romance se změnila ve zběsilý a tragický boj o záchranu. Kolik jim zbývá? Hodina, možná dvě...",
+      "vote_average": 7.9,
+      "poster_path": "/35YXuwDargoGyGvY6f7hJ4SIeza.jpg",
+      "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "categories": [
+        "movies_online"
+      ],
+      "quality": "4K CZ",
       "has_cz_dubbing": true
     },
     {
@@ -2493,7 +2322,7 @@
       "overview": "",
       "vote_average": 7.8,
       "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "backdrop_path": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
+      "backdrop_path": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "genres": [
         "Drama",
         "Komedie"
@@ -2504,70 +2333,6 @@
         "movies_popular",
         "movies_online",
         "movies_comedy"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 1389765,
-      "media_type": "movie",
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "original_title": "Batman: Knightfall Part 2: Knightquest",
-      "year": 2026,
-      "overview": "Batman leží na zemi, poražen zlotřilým géniem Baneem. Bruce Wayne je ochrnutý od pasu dolů a nemůže dál působit jako Batman, a tak je třeba vybrat nového nástupce, který bude bránit Gotham City. Jean-Paul Valley, muž známý také jako Azrael, musí převzít roli Batmana. Budou však jeho násilnější metody stačit k tomu, aby zastavily Banea?",
-      "vote_average": 7.8,
-      "poster_path": "/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
-      "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
-      "genres": [
-        "Animovaný",
-        "Akční",
-        "Dobrodružný"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_action",
-        "movies_animation"
-      ],
-      "quality": "4K",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 911430,
-      "media_type": "movie",
-      "title": "F1",
-      "original_title": "F1",
-      "year": 2025,
-      "overview": "Sonny Hayes, kterému přezdívají „rádoby mistr světa“ FORMULE 1 devadesátých let, byl slibným závodníkem, jemuž kariéru zničila téměř fatální havárie. O třicet let později, kdy se Sonny živí jako nájemný závodník, jej osloví jeho bývalý týmový partner Ruben Cervantes, který je nyní majitelem skomírajícího týmu FORMULE 1. Ruben přesvědčí Sonnyho, aby se vrátil do FORMULE 1, pomohl jeho týmu k vítězství a tím ho zachránil. Sonnyho novým svěřencem je zbrklý nováček Joshua Pearce, který si však chce jít vlastní cestou. Za řevu motorů ale Sonnyho dostihne jeho minulost a on zjistí, že jeho týmový parťák je jeho nejlítější konkurent a že cestu ke svému vykoupení nezvládne sám.",
-      "vote_average": 7.8,
-      "poster_path": "/m7MCATbr5Bw6nIve2uMnjmNtwab.jpg",
-      "backdrop_path": "/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "genres": [
-        "Akční",
-        "Drama"
-      ],
-      "categories": [
-        "movies_action"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 256711,
-      "media_type": "tv",
-      "title": "The Rainmaker",
-      "original_title": "The Rainmaker",
-      "year": 2025,
-      "overview": "Rudy Baylor, mladý a ambiciózní student práv v rámci svých praktických seminářů, kde měl dostat kredity skoro za nic, navštěvuje klub, kde se scházejí nesolventní důchodci a poskytuje jim bezplatnou právní poradnu. Mezi jeho klienty patří rodina Blackových, kteří čelí nejhoršímu možnému scénáři. Jejich milovaný syn Donny bojuje s leukémií a jeho jedinou nadějí na přežití je transplantace kostní dřeně. Ale jejich pojišťovna odmítá zaplatit za tak drahý zákrok a tím odsuzuje Donnyho k jisté smrti. Rudy se rozhodne, že tohle nemůže nechat být a shromáždí důkazy, které prokazují, že postup pojišťovny je protizákonný. Rozhodne se s ní soudit, i když ví, že bude čelit jednomu z nejlepších právníků v zemi, který ho považuje za podřadného soupeře. Ale Rudy je připraven bojovat za spravedlnost za každou cenu.",
-      "vote_average": 7.8,
-      "poster_path": "/tXN1uatHjXMHS3y3phXS5DDG0dd.jpg",
-      "backdrop_path": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
-      "genres": [
-        "Drama",
-        "Mysteriózní"
-      ],
-      "categories": [
-        "tv_trending"
       ],
       "quality": "1080p",
       "has_cz_dubbing": false
@@ -2718,7 +2483,6 @@
         "Thriller"
       ],
       "categories": [
-        "movies_popular",
         "movies_online",
         "movies_action",
         "movies_thriller"
@@ -2748,8 +2512,8 @@
         "movies_action",
         "movies_thriller"
       ],
-      "quality": "4K",
-      "has_cz_dubbing": false
+      "quality": "1080p CZ",
+      "has_cz_dubbing": true
     },
     {
       "id": 1400940,
@@ -2779,27 +2543,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1559982,
-      "media_type": "movie",
-      "title": "Špetka cukru do života",
-      "original_title": "Give Me Some Sugah",
-      "year": 2026,
-      "overview": "Majitelka pekárny v Chicagu je ohromena zázračným objevem, který ji vybízí, aby dohnala ztracený čas, uzdravila staré rány a našla smysl v nečekaném.",
-      "vote_average": 7.7,
-      "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_online"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 414906,
       "media_type": "movie",
       "title": "Batman",
@@ -2818,25 +2561,6 @@
         "movies_thriller"
       ],
       "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 81723,
-      "media_type": "tv",
-      "title": "Pozlacený věk",
-      "original_title": "The Gilded Age",
-      "year": 2022,
-      "overview": "Konec 19. století se v Americe nesl ve znamení velkých hospodářských změn. Příběh začíná v roce 1882, kdy se osiřelá dcera jižanského generála Marian Brooková přestěhuje do newyorského domu ke svým staromódním tetám Agnes van Rhijnové a Adě Brookové.",
-      "vote_average": 7.7,
-      "poster_path": "/msO0qHSe2yrpdkLLoeg0s1Wiiu9.jpg",
-      "backdrop_path": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "genres": [
-        "Drama"
-      ],
-      "categories": [
-        "tv_trending"
-      ],
-      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -2930,27 +2654,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 387,
-      "media_type": "tv",
-      "title": "SpongeBob v kalhotách",
-      "original_title": "SpongeBob SquarePants",
-      "year": 1999,
-      "overview": "Příběhy Sponge Boba, malé mořské houby, která žije na dně oceánu a pracuje v tamním fast foodu Krusty Krab. Bydlí v dvoupatrovém ananasu a se svými kolegy a přáteli zažívá bláznivá dobrodružství.",
-      "vote_average": 7.7,
-      "poster_path": "/skZgdh2cBb9PNdTwANYmb0tH3K6.jpg",
-      "backdrop_path": "/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "genres": [
-        "Animovaný",
-        "Komedie",
-        "Rodinný"
-      ],
-      "categories": [
-        "tv_trending"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 218,
       "media_type": "movie",
       "title": "Terminátor",
@@ -3012,30 +2715,46 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1300968,
+      "id": 1421903,
       "media_type": "movie",
-      "title": "Hunger Games: Úsvit sklizně",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Vlkodlak",
+      "original_title": "Werwulf",
       "year": 2026,
-      "overview": "Začíná Den sklizně padesátého ročníku Hladových her a všechny kraje Panemu svírá strach. Letos, bude do Kapitolu z každého kraje odveden dvojnásobný počet splátců. Haymitch Abernathy z Dvanáctého kraje touží po jediném – přežít den a vrátit se k milované dívce. Když ale mezi čtyřmi vybranými zazní jeho jméno, jeho sny se v jediném okamžiku rozplynou. Hry začínají – a Haymitch brzy pochopí, že nemá šanci vyhrát. Přesto se nehodlá vzdát. Dokáže svůj boj přenést až za hranice smrtící arény?.",
+      "overview": "Anglická vesnice bez jména ve čtrnáctém století. Všude samé bláto a beznaděj. A teď i potoky krve. Po okolí se potuluje děsivé monstrum, které zabíjí všechno živé. Děje se tak vždy v době úplňku. Uprostřed vší té bídy žije farmář se svou ženou a třemi dětmi",
       "vote_average": 7.6,
-      "poster_path": "/roJBhqBnqe6iVW2VUAKau7BdkTP.jpg",
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop_path": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
       "genres": [
-        "Sci-Fi",
-        "Akční",
-        "Dobrodružný"
+        "Horor"
       ],
       "categories": [
         "movies_new",
         "movies_trending",
         "movies_popular",
-        "movies_online",
-        "movies_action",
-        "movies_scifi"
+        "movies_horror"
       ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
+      "quality": "SD CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1559982,
+      "media_type": "movie",
+      "title": "Špetka cukru do života",
+      "original_title": "Give Me Some Sugah",
+      "year": 2026,
+      "overview": "Majitelka pekárny v Chicagu je ohromena zázračným objevem, který ji vybízí, aby dohnala ztracený čas, uzdravila staré rány a našla smysl v nečekaném.",
+      "vote_average": 7.6,
+      "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_online"
+      ],
+      "quality": "CZ",
+      "has_cz_dubbing": true
     },
     {
       "id": 1381071,
@@ -3191,6 +2910,26 @@
       "has_cz_dubbing": true
     },
     {
+      "id": 67384,
+      "media_type": "tv",
+      "title": "Goliáš",
+      "original_title": "Goliath",
+      "year": 2016,
+      "overview": "Billy McBride byl kdysi uznávaným právníkem, který byl vyhnán z vysoko postavené firmy, kterou pomohl založit. Nyní své dny utápí v alkoholu. Nicméně ho z jeho dna vytáhne mladý právník, který byl vyhozen z jeho staré firmy.",
+      "vote_average": 7.6,
+      "poster_path": "/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+      "backdrop_path": "/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg",
+      "genres": [
+        "Krimi",
+        "Drama"
+      ],
+      "categories": [
+        "tv_popular"
+      ],
+      "quality": "HD",
+      "has_cz_dubbing": false
+    },
+    {
       "id": 76341,
       "media_type": "movie",
       "title": "Šílený Max: Zběsilá cesta",
@@ -3208,27 +2947,6 @@
       "categories": [
         "movies_action",
         "movies_scifi"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 38757,
-      "media_type": "movie",
-      "title": "Na vlásku",
-      "original_title": "Tangled",
-      "year": 2010,
-      "overview": "Na vlásku je animovaná hudební komedie plná efektů a dobrodružství o dívce, která má kouzelné vlasy zlaté barvy dlouhé víc než 70 stop. Princezna Locika je unesena z hradu svých rodičů již jako dítě a zamčena v tajné věži a touží po dobrodružství. Nyní je ve věku teenagera s bujnou fantazií a odhodlá se s pomocí temperamentního bandity provést velký husarský kousek. Locika a její komplici nacházejí dobrodružství, srdce, humor a vlasy… spoustu vlasů. Prozrazení jejího královského původu visí na nitce a její únosce je jim v patách. Tato komedie je převyprávěním klasické pohádky bratří Grimmů.",
-      "vote_average": 7.6,
-      "poster_path": "/2bumY5USVgogNm75zEpGCZ1nyk3.jpg",
-      "backdrop_path": "/cWczNud8Y8i8ab0Z4bxos4myWYO.jpg",
-      "genres": [
-        "Animovaný",
-        "Rodinný",
-        "Dobrodružný"
-      ],
-      "categories": [
-        "movies_animation"
       ],
       "quality": "1080p CZ",
       "has_cz_dubbing": true
@@ -3264,7 +2982,7 @@
       "overview": "Producenti akčního dramatu z prostředí námořní kriminální policie, inspirováni seriálem JAG, který pomalu ztrácí ve světě dech, se rozhodli pro novou, dynamičtější a zatím velmi úspěšnou verzi. \n\nPilotní díl seriálu vznikl sestříháním dvou dílů seriálu JAG – Ledová královna a Když tají ledy. Z týmu je zde Gibbs, Tony, Abby a Ducky.\n\nTým speciálních agentů, vedený zkušeným, tvrdým vyšetřovatelem a vyjednavačem Leroy Jethro Gibbsem (Mark Harmon), je schopen řešit zločiny, které jsou spáchány ve vojenském námořnictvu a námořní pěchotě, bez ohledu na postavení, či hodnost. Napětí, akčnost a dobré herecké výkony jsou hlavní atributy, díky kterým seriál získal obrovskou diváckou úspěšnost a televizní stanice ho zařazují do hlavního vysílacího času.\n\nVe snaze přesvědčivě zobrazit prostředí námořního vyšetřovacího úřadu, si autoři pomohli skutečnou existencí NCIS. Scházeli se s agenty NCIS, aby odpozorovali jejich reálný život a měli přehled o každodenních operacích. \n\nHerecké mistrovství a talent Marka Harmona (Leroy Jethro Gibbsom) bylo oceněno udělením ceny Emmy a jeho filmové role mu přinesly několik nominací na udělení Zlatého glóbu.",
       "vote_average": 7.6,
       "poster_path": "/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-      "backdrop_path": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "backdrop_path": "/c1aBrG5s5xFa6Tbnihu2Hhj4t2q.jpg",
       "genres": [
         "Krimi",
         "Drama",
@@ -3313,6 +3031,7 @@
         "Rodinný"
       ],
       "categories": [
+        "movies_comedy",
         "movies_animation"
       ],
       "quality": "1080p CZ",
@@ -3324,9 +3043,9 @@
       "title": "Ebenezer: Vánoční koleda",
       "original_title": "Ebenezer",
       "year": 2026,
-      "overview": "Ebenezer Scrooge (Johnny Depp) miluje jedinou věc na světě. Peníze. Naopak přímo nenávidí všechno, co mají rádi ti ostatní, například Vánoce. V období nejkrásnějších svátků v roce proto bývá velmi nevrlý a je lepší se mu vyhnout velkým obloukem. To bohužel nemůže udělat jeho upracovaný zaměstnanec Bob Cratchit (Rupert Grint), který by chtěl strávit svátky s rodinu, ale jak by mohl o něco takového vůbec požádat? Zkrátka, Ebenezer je zmetek, který dělá lidem ze života peklo a nijak se neznepokojuje tím, že by nějaké peklo mohlo čekat i na něj. Všechno změní jedna noc, ve které Ebenezera navštíví postupně čtyři duchové, kteří mu jeho budoucnost namalují v nepěkně temných barvách. Bude jen na něm, jestli se osudu vzepře a pokusí se být lepší. Aspoň trošičku.",
+      "overview": "Ebenezer Scrooge miluje jedinou věc na světě. Peníze. Naopak přímo nenávidí všechno, co mají rádi ti ostatní, například Vánoce. V období nejkrásnějších svátků v roce proto bývá velmi nevrlý a je lepší se mu vyhnout velkým obloukem. To bohužel nemůže udělat jeho upracovaný zaměstnanec Bob Cratchit, který by chtěl strávit svátky s rodinu, ale jak by mohl o něco takového vůbec požádat? Zkrátka, Ebenezer je zmetek, který dělá lidem ze života peklo a nijak se neznepokojuje tím, že by nějaké peklo mohlo čekat i na něj. Všechno změní jedna noc, ve které Ebenezera navštíví postupně čtyři duchové, kteří mu jeho budoucnost namalují v nepěkně temných barvách. Bude jen na něm, jestli se osudu vzepře a pokusí se být lepší. Aspoň trošičku.",
       "vote_average": 7.5,
-      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "poster_path": "/7nZhvZAhntWCGQQJIOnObykJWOq.jpg",
       "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
       "genres": [
         "Fantasy",
@@ -3562,6 +3281,27 @@
       "has_cz_dubbing": true
     },
     {
+      "id": 228150,
+      "media_type": "movie",
+      "title": "Železná srdce",
+      "original_title": "Fury",
+      "year": 2014,
+      "overview": "Duben 1945. Zatímco se spojenecká armáda pokouší o finální ofenzívu na evropské frontě, ujímá se válečný veterán, armádní seržant Wardaddy, velení tanku Sherman a vydává se s jeho pětičlennou posádkou na vražednou misi v týlu nepřítele. Tváří v tvář přesile početní i palebné a v doprovodu naprostého zelenáče, který se v jejich četě souhrou okolností ocitl, je Wardaddy se svými muži nucen získat navzdory veškeré pravděpodobnosti štěstí na svou stranu a dovést do úspěšného konce své hrdinské pokusy zaútočit na samotné srdce nacistického Německa.",
+      "vote_average": 7.5,
+      "poster_path": "/cxhOaH49nLC0t15eo2ndKsnsW3Z.jpg",
+      "backdrop_path": "/95ckrV6wQgbffurAVmETQ5YKASL.jpg",
+      "genres": [
+        "Válečný",
+        "Drama",
+        "Akční"
+      ],
+      "categories": [
+        "movies_action"
+      ],
+      "quality": "4K CZ",
+      "has_cz_dubbing": true
+    },
+    {
       "id": 138843,
       "media_type": "movie",
       "title": "V zajetí démonů",
@@ -3579,6 +3319,27 @@
         "movies_horror"
       ],
       "quality": "4K CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 345,
+      "media_type": "movie",
+      "title": "Eyes Wide Shut",
+      "original_title": "Eyes Wide Shut",
+      "year": 1999,
+      "overview": "Zámožný newyorský lékař William Harford s manželkou Alicí pomalu upadají do vztahového stereotypu. Ten nečekaně naruší Alicino přiznání, že během dovolené tolik toužila po sexu s pohledným námořníkem, že by se kvůli tomu vzdala manžela, dítěte i současného života. Žárlivostí zmítaný William odmítne možnost milostného dobrodružství s dcerou svého pacienta i s prostitutkou, ale zlákán vyprávěním kamaráda Nicka pronikne na utajenou luxusní orgii, jejíž účastníci s karnevalovými maskami provádějí záhadný sexuální rituál. Je však odhalen a před nejasným trestem ho zachrání jedna z dívek, která nabídne, že se místo něj obětuje. Zanedlouho William objeví její tělo v márnici",
+      "vote_average": 7.5,
+      "poster_path": "/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+      "backdrop_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mysteriózní"
+      ],
+      "categories": [
+        "movies_thriller"
+      ],
+      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -3604,27 +3365,24 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1457866,
+      "id": 984,
       "media_type": "movie",
-      "title": "Další (ne)zdary Cliffa Boothe",
-      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "year": 2026,
-      "overview": "Píše se rok 1977 a Hollywood už není to, co býval. Zatímco kina po celém světě začínají ovládat vesmírné ságy a velkolepé blockbustery, Cliff Booth se pohybuje v mnohem špinavější realitě. Už to není jen kaskadér bez práce; stal se z něj muž, kterého studia volají, když mají problém, který policie nesmí vyřešit. Jako profesionální „fixer“ dostává Cliff zakázku, která ho zavede hluboko do podsvětí slunného Los Angeles. Musí vypátrat zmizelou herečku a přitom se proplétat mezi ambiciózními producenty, nebezpečnými gangy a stíny vlastní minulosti, která ho neustále dohání. V režii Davida Finchera a podle scénáře Quentina Tarantina přichází stylový kriminální thriller o muži, který s ledovým klidem a plechovkou piva v ruce uklidí jakýkoliv nepořádek. Ale v městě plném lží a neonů může být tentokrát i pro Cliffa Bootha cena za pravdu příliš vysoká.",
-      "vote_average": 7.4,
-      "poster_path": "/5k4Wkv1RuKpuYRYVyztdfwVEHVV.jpg",
-      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "title": "Drsný Harry",
+      "original_title": "Dirty Harry",
+      "year": 1971,
+      "overview": "Obyvatele San Franciska ohrožuje neznámý střelec. Nejnovější obětí je půvabná mladá žena, kterou zastřelí v bazénu na střeše jednoho z mrakodrapů. Starosta San Franciska dostane dopis, ve kterém střelec žádá 100 000 dolarů, jinak zastřelí každý den jednoho člověka. Ukáže se, že svou hrozbu myslí vážně. Pátráním je pověřen inspektor Harry Callahan, známý tím, že chce zneškodnit protivníka za každou cenu. Harrymu je přidělen nový parťák, Mexikánec Chico Gonzáles. Harry nastraží na střelce léčku, jemu se ale podaří uprchnout. Následuje dopis, ve kterém oznamuje, že unesl dívku Annu, zakopal ji na tajném místě, a pokud nedostane 200 000 dolarů, dívka zahyne. Harry a Chico vyrážejí do akce, jsou ale oba zraněni. Harry přesto pokračuje v honbě za střelcem dál. Podaří se mu jej zatknout a zachránit nevinnou oběť?",
+      "vote_average": 7.5,
+      "poster_path": "/scl2JDHzYoIEs5xyYy5ITCfyY0G.jpg",
+      "backdrop_path": "/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
       "genres": [
-        "Komedie",
-        "Krimi"
+        "Akční",
+        "Krimi",
+        "Thriller"
       ],
       "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_online",
-        "movies_comedy"
+        "movies_thriller"
       ],
-      "quality": "4K CZ",
+      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -3669,10 +3427,11 @@
       "categories": [
         "movies_new",
         "movies_trending",
+        "movies_popular",
         "movies_online",
         "movies_comedy"
       ],
-      "quality": "1080p",
+      "quality": "4K",
       "has_cz_dubbing": false
     },
     {
@@ -3717,69 +3476,24 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 114461,
+      "id": 248830,
       "media_type": "tv",
-      "title": "Ahsoka",
-      "original_title": "Ahsoka",
-      "year": 2023,
-      "overview": "Ahsoka Tano, bývalá Jedi, která přežila vyhlazení celého řádu, se snaží zabránit nové hrozbě, která ohrožuje celou galaxii po pádu Impéria.",
+      "title": "Druhá šance na greenu",
+      "original_title": "Stick",
+      "year": 2025,
+      "overview": "Pryce Cahill kdysi mířil mezi golfové legendy, jenže jeho kariéru zničil výlev vzteku na hřišti. Sotva se drží nad vodou, ale všechny naděje vloží do Santiho, talentovaného chlapce s obřím potenciálem.",
       "vote_average": 7.4,
-      "poster_path": "/gYpuQ8UzqaSt1Rm2GXjDLI0BDR1.jpg",
-      "backdrop_path": "/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg",
+      "poster_path": "/1yQoJgfhvUsVLo59iTNa897M5lV.jpg",
+      "backdrop_path": "/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
       "genres": [
-        "Sci-Fi a Fantasy",
-        "Akční a dobrodružný",
-        "Drama",
-        "Válka a politika"
+        "Komedie",
+        "Drama"
       ],
       "categories": [
         "tv_trending"
       ],
-      "quality": "1080p",
+      "quality": "4K",
       "has_cz_dubbing": false
-    },
-    {
-      "id": 466272,
-      "media_type": "movie",
-      "title": "Tenkrát v Hollywoodu",
-      "original_title": "Once Upon a Time in... Hollywood",
-      "year": 2019,
-      "overview": "Televizní herec a jeho dlouholetý kaskadér se rozhodnou, že se prosadí u filmu na konci zlaté éry Hollywoodu - v roce 1969 v Los Angeles.",
-      "vote_average": 7.4,
-      "poster_path": "/rXOsDwVOZ2oWZDfLx75PzinELX9.jpg",
-      "backdrop_path": "/er1S5nJyDSkmy7i2KkPMBjbwK8x.jpg",
-      "genres": [
-        "Komedie",
-        "Drama",
-        "Thriller"
-      ],
-      "categories": [
-        "movies_comedy",
-        "movies_thriller"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 284054,
-      "media_type": "movie",
-      "title": "Black Panther",
-      "original_title": "Black Panther",
-      "year": 2018,
-      "overview": "Film od studia Marvel Black Panther je dobrodružstvím válečníka T’Chally, který se po smrti svého otce, krále Wakandy, vrací domů do odloučené, avšak technologicky vyspělé africké země, aby se stal novým právoplatným králem. Když se však znovu objeví mocný dávný nepřítel, jsou T’Challovy schopnosti jako krále a Black Panthera podrobeny těžké zkoušce, neboť T’Challa je vtažen do konfliktu ohrožujícího nejen Wakandu, ale i celý svět. Tváří tvář zradě a ohrožení musí mladý král zmobilizovat své spojence a využít naplno sílu Black Pantera, aby porazil své nepřátele a zajistil svému národu a jeho kultuře bezpečnou budoucnost",
-      "vote_average": 7.4,
-      "poster_path": "/oAjPcjYdrF9TZV3J8vVXLFVyQ5E.jpg",
-      "backdrop_path": "/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
-      "genres": [
-        "Akční",
-        "Dobrodružný",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "movies_scifi"
-      ],
-      "quality": "4K CZ",
-      "has_cz_dubbing": true
     },
     {
       "id": 447332,
@@ -3888,6 +3602,49 @@
       "has_cz_dubbing": true
     },
     {
+      "id": 1457866,
+      "media_type": "movie",
+      "title": "Další (ne)zdary Cliffa Boothe",
+      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": 2026,
+      "overview": "Píše se rok 1977 a Hollywood už není to, co býval. Zatímco kina po celém světě začínají ovládat vesmírné ságy a velkolepé blockbustery, Cliff Booth se pohybuje v mnohem špinavější realitě. Už to není jen kaskadér bez práce; stal se z něj muž, kterého studia volají, když mají problém, který policie nesmí vyřešit. Jako profesionální „fixer“ dostává Cliff zakázku, která ho zavede hluboko do podsvětí slunného Los Angeles. Musí vypátrat zmizelou herečku a přitom se proplétat mezi ambiciózními producenty, nebezpečnými gangy a stíny vlastní minulosti, která ho neustále dohání. V režii Davida Finchera a podle scénáře Quentina Tarantina přichází stylový kriminální thriller o muži, který s ledovým klidem a plechovkou piva v ruce uklidí jakýkoliv nepořádek. Ale v městě plném lží a neonů může být tentokrát i pro Cliffa Bootha cena za pravdu příliš vysoká.",
+      "vote_average": 7.3,
+      "poster_path": "/5k4Wkv1RuKpuYRYVyztdfwVEHVV.jpg",
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "genres": [
+        "Komedie",
+        "Krimi"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_trending",
+        "movies_popular",
+        "movies_online",
+        "movies_comedy"
+      ],
+      "quality": "4K CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1401459,
+      "media_type": "movie",
+      "title": "Fjord",
+      "original_title": "Fjord",
+      "year": 2026,
+      "overview": "Mladá rumunsko-norská rodina Gheorgiových se usadí v odlehlé vesnici u norských fjordů, kde hledá nový začátek. Vřelé přijetí ze strany nových sousedů však naruší nečekané obvinění, jež rozvrátí její poklidný život. Rozbíhá se vyšetřování a soudní proces, který proti sobě staví tradiční rodinné hodnoty a přísná pravidla norského systému na ochranu dětí.",
+      "vote_average": 7.3,
+      "poster_path": "/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+      "backdrop_path": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "categories": [
+        "movies_trending"
+      ],
+      "quality": "1080p",
+      "has_cz_dubbing": false
+    },
+    {
       "id": 986056,
       "media_type": "movie",
       "title": "Thunderbolts*",
@@ -3948,28 +3705,6 @@
         "tv_trending"
       ],
       "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 103540,
-      "media_type": "tv",
-      "title": "Percy Jackson a Olympané",
-      "original_title": "Percy Jackson and the Olympians",
-      "year": 2023,
-      "overview": "Percy Jackson se vydává na nebezpečnou výpravu. Na své cestě napříč Amerikou musí přemoct netvory a přechytračit bohy, aby přinesl zpět Diův blesk a zabránil vypuknutí války. S pomocí svých druhů Annabeth a Grovera se Percy při svém putování přiblíží odpovědím na palčivé otázky: jak zapadnout do světa, kde se cítí nesvůj, a zjistit, kým je mu souzeno se stát.",
-      "vote_average": 7.3,
-      "poster_path": "/xfQWoUKqOtQsVPBJ7tIGRddeUS2.jpg",
-      "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "genres": [
-        "Akční a dobrodružný",
-        "Sci-Fi a Fantasy",
-        "Drama",
-        "Rodinný"
-      ],
-      "categories": [
-        "tv_trending"
-      ],
-      "quality": "1080p CZ",
       "has_cz_dubbing": true
     },
     {
@@ -4055,6 +3790,53 @@
       ],
       "quality": "4K",
       "has_cz_dubbing": false
+    },
+    {
+      "id": 9502,
+      "media_type": "movie",
+      "title": "Kung Fu Panda",
+      "original_title": "Kung Fu Panda",
+      "year": 2008,
+      "overview": "Animovaná komedie pro celou rodinu o líné, neuctivé a flakáčské pandě Po (v originále Jack Black), která se musí naučit kung-fu, aby zachránila Údolí Klidu před zlým sněžným leopardem Tai Lungem (Ian McShane). Příběh se odehrává ve staré Číně a převrátí neměnný svět bojových umění vzhůru nohama. Po se nakonec naučí věřit sám sobě a stane se mistrem kung-fu a leopardovi nebezpečným protivníkem.",
+      "vote_average": 7.3,
+      "poster_path": "/o2uuhQOMhdfFwX7EkifUJVWlyN7.jpg",
+      "backdrop_path": "/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "genres": [
+        "Akční",
+        "Animovaný",
+        "Komedie",
+        "Rodinný"
+      ],
+      "categories": [
+        "movies_animation"
+      ],
+      "quality": "4K CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1579433,
+      "media_type": "movie",
+      "title": "Mise napříč 2",
+      "original_title": "크로스 2",
+      "year": 2026,
+      "overview": "Právě ve chvíli, kdy se život vrací do normálu, čeká na bývalého agenta, z něhož se stal muž v domácnosti, a jeho manželku detektivku tajná mise: získat zpět ztracený královský poklad z éry Joseon.",
+      "vote_average": 7.2,
+      "poster_path": "/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+      "backdrop_path": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "genres": [
+        "Akční",
+        "Komedie"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_trending",
+        "movies_popular",
+        "movies_online",
+        "movies_action",
+        "movies_comedy"
+      ],
+      "quality": "1080p CZ",
+      "has_cz_dubbing": true
     },
     {
       "id": 950028,
@@ -4187,6 +3969,27 @@
       "has_cz_dubbing": true
     },
     {
+      "id": 32415,
+      "media_type": "tv",
+      "title": "Conan",
+      "original_title": "Conan",
+      "year": 2010,
+      "overview": "",
+      "vote_average": 7.2,
+      "poster_path": "/oQxrvUhP3ycwnlxIrIMQ9Z3kleq.jpg",
+      "backdrop_path": "/2Ib8kvWa9gGhJrAfGlhIvbmtbWn.jpg",
+      "genres": [
+        "Talk show",
+        "Komedie",
+        "Zprávy"
+      ],
+      "categories": [
+        "tv_popular"
+      ],
+      "quality": "HD",
+      "has_cz_dubbing": false
+    },
+    {
       "id": 5825,
       "media_type": "movie",
       "title": "Vánoční prázdniny",
@@ -4221,84 +4024,10 @@
         "Komedie"
       ],
       "categories": [
-        "movies_comedy",
         "movies_horror"
       ],
       "quality": "1080p CZ",
       "has_cz_dubbing": true
-    },
-    {
-      "id": 850,
-      "media_type": "movie",
-      "title": "Vánoční příběh",
-      "original_title": "A Christmas Story",
-      "year": 1983,
-      "overview": "Je skoro čas Vánoc a malý Ralph má veliké přání. Chtěl by dostat pod stromeček překrásnou pušku komiksového hrdiny \"Červeného jezdce\", kterou chodí každý den obdivovat před výlohu obchodu. Bohužel ale neví, jak má rodiče přesvědčit, aby mu pušku koupili. Jeho máma je zásadně proti, protože se bojí, že by si s ní ublížil a považuje ji za velmi nebezpečnou. Vánoce se však nezadržitelně blíží, a tak Ralph neváhá a rozhodne se navštívit samotného Santa Clause v obchodním domě v naději, že vyhoví jeho žádosti a splní mu tak jeho sen. Podaří se malému Ralphovi uspět?",
-      "vote_average": 7.2,
-      "poster_path": "/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-      "backdrop_path": "/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
-      "genres": [
-        "Komedie",
-        "Rodinný"
-      ],
-      "categories": [
-        "movies_comedy"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 1579433,
-      "media_type": "movie",
-      "title": "Mise napříč 2",
-      "original_title": "크로스 2",
-      "year": 2026,
-      "overview": "Právě ve chvíli, kdy se život vrací do normálu, čeká na bývalého agenta, z něhož se stal muž v domácnosti, a jeho manželku detektivku tajná mise: získat zpět ztracený královský poklad z éry Joseon.",
-      "vote_average": 7.1,
-      "poster_path": "/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
-      "backdrop_path": "/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
-      "genres": [
-        "Akční",
-        "Komedie"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_online",
-        "movies_action",
-        "movies_comedy"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 1117898,
-      "media_type": "movie",
-      "title": "Kocour v klobouku",
-      "original_title": "The Cat in the Hat",
-      "year": 2026,
-      "overview": "Kočka dostala svůj dosud nejnáročnější úkol – musí rozveselit sourozence Gabby a Sebastiana, kteří si zvykají na život v novém městě. Tento agent chaosu, známý tím, že posouvá hranice, se musí osvědčit, jinak riskuje, že navždy přijde o svůj kouzelný klobouk.",
-      "vote_average": 7.1,
-      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "genres": [
-        "Animovaný",
-        "Fantasy",
-        "Dobrodružný",
-        "Rodinný",
-        "Komedie"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_online",
-        "movies_comedy",
-        "movies_animation"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
     },
     {
       "id": 1058424,
@@ -4370,26 +4099,6 @@
       "has_cz_dubbing": false
     },
     {
-      "id": 1078446,
-      "media_type": "movie",
-      "title": "Šílená noc 2",
-      "original_title": "Violent Night 2",
-      "year": 2026,
-      "overview": "Když Santa zapomene na pravý význam Vánoc, ocitne se uprostřed rušného nákupního centra, jehož komunita zoufale potřebuje jeho pomoc. Jenže jeho kouzla jsou pryč a na záchranu centra před bandou nebezpečných grázlů mu nezbývá mnoho času. Santa musí znovu najít víru v dobro a na poslední chvíli povolat posily od jediné osoby, se kterou si žádný padouch nechce zahrávat – paní Clausové.",
-      "vote_average": 7.1,
-      "poster_path": "/2HBkchyAzy2WNVdIiBAoWWSw4wu.jpg",
-      "backdrop_path": "/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "genres": [
-        "Akční",
-        "Komedie"
-      ],
-      "categories": [
-        "movies_comedy"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
       "id": 1384216,
       "media_type": "movie",
       "title": "Vzhlížet ke hvězdám",
@@ -4405,6 +4114,7 @@
         "Sci-Fi"
       ],
       "categories": [
+        "movies_scifi",
         "movies_thriller"
       ],
       "quality": "CZ",
@@ -4452,6 +4162,27 @@
       "has_cz_dubbing": true
     },
     {
+      "id": 497698,
+      "media_type": "movie",
+      "title": "Black Widow",
+      "original_title": "Black Widow",
+      "year": 2021,
+      "overview": "Skupina velmi nebezpečných lidí odhalila už téměř zapomenutou minulost Black Widow, a ta se proto musí vydat na cestu napříč celým světem, zatímco je pronásledována Taskmasterem – neúprosným zabijákem, jehož jediný úkol je ji zničit.",
+      "vote_average": 7.1,
+      "poster_path": "/zL4dwM9UpYQMIpdqmxvsnlHmkgm.jpg",
+      "backdrop_path": "/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "genres": [
+        "Akční",
+        "Dobrodružný",
+        "Sci-Fi"
+      ],
+      "categories": [
+        "movies_scifi"
+      ],
+      "quality": "SD CZ",
+      "has_cz_dubbing": true
+    },
+    {
       "id": 530385,
       "media_type": "movie",
       "title": "Slunovrat",
@@ -4487,7 +4218,6 @@
         "Romantický"
       ],
       "categories": [
-        "movies_online",
         "movies_comedy"
       ],
       "quality": "1080p CZ",
@@ -4509,7 +4239,6 @@
         "Drama"
       ],
       "categories": [
-        "movies_popular",
         "movies_online",
         "movies_comedy"
       ],
@@ -4517,27 +4246,59 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1083381,
+      "id": 1117898,
       "media_type": "movie",
-      "title": "Backrooms",
-      "original_title": "Backrooms",
+      "title": "Kocour v klobouku",
+      "original_title": "The Cat in the Hat",
       "year": 2026,
-      "overview": "Psychoterapeutka se vydává na nebezpečnou cestu do podivné, nadpozemské dimenze, aby našla svého pohřešovaného pacienta. V prostoru, kde přestávají platit zákony reality a každé rozhodnutí může mít fatální následky, je nucena čelit nejen znepokojivým jevům kolem sebe, ale i vlastním obavám a pochybnostem. S každým krokem hlouběji do neznáma se hranice mezi skutečností a iluzí stírá a záchrana pacienta začíná být čím dál nejistější.",
+      "overview": "Kočka dostala svůj dosud nejnáročnější úkol – musí rozveselit sourozence Gabby a Sebastiana, kteří si zvykají na život v novém městě. Tento agent chaosu, známý tím, že posouvá hranice, se musí osvědčit, jinak riskuje, že navždy přijde o svůj kouzelný klobouk.",
       "vote_average": 7.0,
-      "poster_path": "/htY2mz7fcj5qZRTvkxMFCo45yQk.jpg",
-      "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
       "genres": [
-        "Horor",
-        "Mysteriózní",
+        "Animovaný",
+        "Fantasy",
+        "Dobrodružný",
+        "Rodinný",
+        "Komedie"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_popular",
+        "movies_online",
+        "movies_comedy",
+        "movies_animation"
+      ],
+      "quality": "1080p",
+      "has_cz_dubbing": false
+    },
+    {
+      "id": 1300926,
+      "media_type": "movie",
+      "title": "Angry Birds ve filmu 3",
+      "original_title": "The Angry Birds Movie 3",
+      "year": 2026,
+      "overview": "Red čelí své dosud největší výzvě – přežít rodičovství… a přitom zachránit svět.",
+      "vote_average": 7.0,
+      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "genres": [
+        "Dobrodružný",
+        "Animovaný",
+        "Komedie",
+        "Rodinný",
         "Sci-Fi"
       ],
       "categories": [
+        "movies_new",
         "movies_trending",
+        "movies_popular",
+        "movies_comedy",
         "movies_scifi",
-        "movies_horror"
+        "movies_animation"
       ],
-      "quality": "720p CZ",
-      "has_cz_dubbing": true
+      "quality": "1080p",
+      "has_cz_dubbing": false
     },
     {
       "id": 1198994,
@@ -4622,58 +4383,27 @@
       "has_cz_dubbing": false
     },
     {
-      "id": 1260649,
+      "id": 1101383,
       "media_type": "movie",
-      "title": "Jumanji: Velký útěk",
-      "original_title": "Jumanji: Open World",
+      "title": "Konec Oak Street",
+      "original_title": "The End of Oak Street",
       "year": 2026,
-      "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
+      "overview": "Po záhadné kosmické události je Oak Street vytržena z poklidného předměstí a přenesena na neznámé místo. Rodina Plattových brzy zjišťuje, že jejich přežití závisí na jediné věci – držet při sobě. V prostředí, které se proměnilo k nepoznání, musí společně čelit nejistotě, strachu i nečekaným výzvám a najít cestu, jak obstát v novém, zcela cizím světě.",
       "vote_average": 6.9,
-      "poster_path": "/qnVaryatqlZXZxikul2AqrkMWK2.jpg",
-      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "poster_path": "/zh3YorYqTqLHWEFOr97OQGOx5In.jpg",
+      "backdrop_path": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
       "genres": [
-        "Dobrodružný",
-        "Komedie",
-        "Fantasy",
-        "Akční"
+        "Sci-Fi",
+        "Mysteriózní",
+        "Thriller"
       ],
       "categories": [
         "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_action",
-        "movies_comedy"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 1300926,
-      "media_type": "movie",
-      "title": "Angry Birds ve filmu 3",
-      "original_title": "The Angry Birds Movie 3",
-      "year": 2026,
-      "overview": "Red čelí své dosud největší výzvě – přežít rodičovství… a přitom zachránit svět.",
-      "vote_average": 6.9,
-      "poster_path": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "genres": [
-        "Dobrodružný",
-        "Animovaný",
-        "Komedie",
-        "Rodinný",
-        "Sci-Fi"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_comedy",
         "movies_scifi",
-        "movies_animation"
+        "movies_thriller"
       ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
+      "quality": "4K CZ",
+      "has_cz_dubbing": true
     },
     {
       "id": 1400336,
@@ -4696,29 +4426,6 @@
       ],
       "quality": "1080p",
       "has_cz_dubbing": false
-    },
-    {
-      "id": 1101383,
-      "media_type": "movie",
-      "title": "Konec Oak Street",
-      "original_title": "The End of Oak Street",
-      "year": 2026,
-      "overview": "Po záhadné kosmické události je Oak Street vytržena z poklidného předměstí a přenesena na neznámé místo. Rodina Plattových brzy zjišťuje, že jejich přežití závisí na jediné věci – držet při sobě. V prostředí, které se proměnilo k nepoznání, musí společně čelit nejistotě, strachu i nečekaným výzvám a najít cestu, jak obstát v novém, zcela cizím světě.",
-      "vote_average": 6.9,
-      "poster_path": "/zh3YorYqTqLHWEFOr97OQGOx5In.jpg",
-      "backdrop_path": "/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "genres": [
-        "Sci-Fi",
-        "Mysteriózní",
-        "Thriller"
-      ],
-      "categories": [
-        "movies_new",
-        "movies_scifi",
-        "movies_thriller"
-      ],
-      "quality": "4K CZ",
-      "has_cz_dubbing": true
     },
     {
       "id": 1325734,
@@ -4862,7 +4569,6 @@
         "Fantasy"
       ],
       "categories": [
-        "movies_online",
         "movies_comedy",
         "movies_animation"
       ],
@@ -4976,25 +4682,50 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1437511,
+      "id": 1260649,
       "media_type": "movie",
-      "title": "Jak udělat banku",
-      "original_title": "How to Rob a Bank",
+      "title": "Jumanji: Velký útěk",
+      "original_title": "Jumanji: Open World",
       "year": 2026,
-      "overview": "Skupina bankovních lupičů, kteří se skvěle vyznají na sociálních sítích, vysílá své troufalé loupeže v přímém přenosu. Netuší však, že se díky své rostoucí virální slávě dostali do hledáčku zkušeného agenta FBI a geniální softwarové inženýrky. I když se tato nesourodá dvojice nebezpečně blíží, zločinecký gang překračuje všechny hranice a v sázku dává úplně všechno – v rámci své dosud nejambicióznější loupeže.",
+      "overview": "Třetí díl nové série obrací pravidla slavného světa naruby. Zatímco v předchozích filmech byli hráči vtaženi do světa Jumanji, tentokrát se samotná hra vymkne kontrole a její džungle, monstra i legendární avatary vypustí přímo do skutečného světa. Doktor Smolder Bravestone, Ruby Roundhouseová, Profesor Oberon i Mouse Finbar se ocitají mimo herní hranice, jenže uvěznění v porouchaném „demo režimu“ rozpoutají kolem sebe naprostý chaos. Spencer a jeho přátelé proto musí znovu spojit síly a zastavit Jumanji dřív, než promění realitu ve své vlastní nebezpečné hřiště.",
       "vote_average": 6.8,
-      "poster_path": "/pNJpAc9n1MSMww4J5FABnDkBmw4.jpg",
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "poster_path": "/qnVaryatqlZXZxikul2AqrkMWK2.jpg",
+      "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
       "genres": [
-        "Akční",
-        "Krimi",
-        "Thriller"
+        "Dobrodružný",
+        "Komedie",
+        "Fantasy",
+        "Akční"
       ],
       "categories": [
-        "movies_thriller"
+        "movies_new",
+        "movies_trending",
+        "movies_popular",
+        "movies_action",
+        "movies_comedy"
       ],
-      "quality": "SD CZ",
-      "has_cz_dubbing": true
+      "quality": "1080p",
+      "has_cz_dubbing": false
+    },
+    {
+      "id": 426063,
+      "media_type": "movie",
+      "title": "Nosferatu",
+      "original_title": "Nosferatu",
+      "year": 2024,
+      "overview": "Starověký transylvánský upír se v Německu 19. století stane posedlým vystrašenou mladou ženou, což přináší nevýslovnou hrůzu.",
+      "vote_average": 6.8,
+      "poster_path": "/6pyJ6j6gizcdq1aB9kOmb4azQU6.jpg",
+      "backdrop_path": "/uWOJbarUXfVf6B4o0368dh138eR.jpg",
+      "genres": [
+        "Horor",
+        "Fantasy"
+      ],
+      "categories": [
+        "movies_horror"
+      ],
+      "quality": "1080p",
+      "has_cz_dubbing": false
     },
     {
       "id": 762504,
@@ -5106,24 +4837,24 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1551025,
+      "id": 1437511,
       "media_type": "movie",
-      "title": "Bodyguardka",
-      "original_title": "Guarding Stars",
+      "title": "Jak udělat banku",
+      "original_title": "How to Rob a Bank",
       "year": 2026,
-      "overview": "Nekompromisní osobní strážkyně vyrazí do Montany na ranč se slavným hercem, kterého má chránit. O Vánocích tam předstírají, že jsou pár, a možná z toho bude i něco víc.",
+      "overview": "Skupina bankovních lupičů, kteří se skvěle vyznají na sociálních sítích, vysílá své troufalé loupeže v přímém přenosu. Netuší však, že se díky své rostoucí virální slávě dostali do hledáčku zkušeného agenta FBI a geniální softwarové inženýrky. I když se tato nesourodá dvojice nebezpečně blíží, zločinecký gang překračuje všechny hranice a v sázku dává úplně všechno – v rámci své dosud nejambicióznější loupeže.",
       "vote_average": 6.7,
-      "poster_path": "/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
-      "backdrop_path": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+      "poster_path": "/pNJpAc9n1MSMww4J5FABnDkBmw4.jpg",
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "genres": [
-        "Romantický",
-        "Komedie"
+        "Akční",
+        "Krimi",
+        "Thriller"
       ],
       "categories": [
-        "movies_new",
-        "movies_comedy"
+        "movies_thriller"
       ],
-      "quality": "4K CZ",
+      "quality": "SD CZ",
       "has_cz_dubbing": true
     },
     {
@@ -5168,26 +4899,6 @@
       ],
       "quality": "CZ",
       "has_cz_dubbing": true
-    },
-    {
-      "id": 426063,
-      "media_type": "movie",
-      "title": "Nosferatu",
-      "original_title": "Nosferatu",
-      "year": 2024,
-      "overview": "Starověký transylvánský upír se v Německu 19. století stane posedlým vystrašenou mladou ženou, což přináší nevýslovnou hrůzu.",
-      "vote_average": 6.7,
-      "poster_path": "/6pyJ6j6gizcdq1aB9kOmb4azQU6.jpg",
-      "backdrop_path": "/uWOJbarUXfVf6B4o0368dh138eR.jpg",
-      "genres": [
-        "Horor",
-        "Fantasy"
-      ],
-      "categories": [
-        "movies_horror"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
     },
     {
       "id": 760104,
@@ -5252,47 +4963,24 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 4656,
-      "media_type": "tv",
-      "title": "Raw",
-      "original_title": "Raw",
-      "year": 1993,
-      "overview": "",
-      "vote_average": 6.7,
-      "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-      "backdrop_path": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
-      "genres": [
-        "Reality-TV"
-      ],
-      "categories": [
-        "tv_popular"
-      ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
-    },
-    {
-      "id": 1003596,
+      "id": 1551025,
       "media_type": "movie",
-      "title": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
+      "title": "Bodyguardka",
+      "original_title": "Guarding Stars",
       "year": 2026,
-      "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
+      "overview": "Nekompromisní osobní strážkyně vyrazí do Montany na ranč se slavným hercem, kterého má chránit. O Vánocích tam předstírají, že jsou pár, a možná z toho bude i něco víc.",
       "vote_average": 6.6,
-      "poster_path": "/jHWconIl55x9UD6roq5iai3Nbde.jpg",
-      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "poster_path": "/jqgeN5KDzk3HPUrQotXcKQHGq2M.jpg",
+      "backdrop_path": "/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "genres": [
-        "Sci-Fi",
-        "Akční",
-        "Dobrodružný"
+        "Romantický",
+        "Komedie"
       ],
       "categories": [
         "movies_new",
-        "movies_trending",
-        "movies_popular",
-        "movies_action",
-        "movies_scifi"
+        "movies_comedy"
       ],
-      "quality": "1080p CZ",
+      "quality": "4K CZ",
       "has_cz_dubbing": true
     },
     {
@@ -5324,14 +5012,15 @@
       "year": 2026,
       "overview": "V roce 2006 se moderátor pořadu „To Catch a Predator“ Chris Hansen vydává na cestu, která má zapsat do televizních dějin. Když se však riskantní operace smrtelně zvrtne, jeho navenek dokonalý sen o slávě se promění v noční můru ve znamení předváděné spravedlnosti.",
       "vote_average": 6.6,
-      "poster_path": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "backdrop_path": "/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "poster_path": "/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+      "backdrop_path": "/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
       "genres": [
         "Thriller",
         "Drama",
         "Krimi"
       ],
       "categories": [
+        "movies_new",
         "movies_trending",
         "movies_thriller"
       ],
@@ -5360,24 +5049,49 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 171802,
-      "media_type": "tv",
-      "title": "Blade Runner 2099",
-      "original_title": "Blade Runner 2099",
-      "year": 2026,
-      "overview": "Cora, uprchlice, která se stala Blade Runnerem, spojí síly s umírající replikantkou Olwen, aby v nově zrozeném Los Angeles vypátraly jiného uprchlíka. Společně odhalí pravdu, která hrozí zničením jejich křehkého města.",
+      "id": 270303,
+      "media_type": "movie",
+      "title": "Neutečeš",
+      "original_title": "It Follows",
+      "year": 2015,
+      "overview": "Devatenáctiletá Jay se po příjemné chvilce na zadní sedačce auta se sympatickým mladíkem ocitne svázaná v opuštěné továrně. A mladík ji zpovzdálí opatrně pozoruje. Čeká na okamžik, kdy se objeví démoni. Na okamžik, kdy to pro něj celé skončí a pro ni naopak začne. Nekonečná noční můra.",
       "vote_average": 6.6,
-      "poster_path": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdrop_path": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "poster_path": "/rvWkOlOY7ZeciiI507G9NtjkIJO.jpg",
+      "backdrop_path": "/ikaRI4yMxKOje5SmOlAhOBUnicL.jpg",
       "genres": [
-        "Sci-Fi a Fantasy",
-        "Drama"
+        "Horor",
+        "Mysteriózní"
       ],
       "categories": [
-        "tv_trending"
+        "movies_horror"
       ],
-      "quality": "1080p",
-      "has_cz_dubbing": false
+      "quality": "1080p CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 1003596,
+      "media_type": "movie",
+      "title": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "year": 2026,
+      "overview": "Oblíbení hrdinové ze tří odlišných vesmírů míří na smrtící střetný kurz a čelí existenční hrozbě, jakou dosud nepoznali.",
+      "vote_average": 6.5,
+      "poster_path": "/jHWconIl55x9UD6roq5iai3Nbde.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "genres": [
+        "Sci-Fi",
+        "Akční",
+        "Dobrodružný"
+      ],
+      "categories": [
+        "movies_new",
+        "movies_trending",
+        "movies_popular",
+        "movies_action",
+        "movies_scifi"
+      ],
+      "quality": "CZ",
+      "has_cz_dubbing": true
     },
     {
       "id": 1153576,
@@ -5437,9 +5151,29 @@
       "categories": [
         "movies_new",
         "movies_trending",
-        "movies_popular",
         "movies_online",
         "movies_comedy"
+      ],
+      "quality": "CZ",
+      "has_cz_dubbing": true
+    },
+    {
+      "id": 254630,
+      "media_type": "tv",
+      "title": "12 12 12",
+      "original_title": "12 12 12",
+      "year": 2026,
+      "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
+      "vote_average": 6.3,
+      "poster_path": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "backdrop_path": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "genres": [
+        "Akční a dobrodružný",
+        "Krimi",
+        "Drama"
+      ],
+      "categories": [
+        "tv_trending"
       ],
       "quality": "CZ",
       "has_cz_dubbing": true
@@ -5487,27 +5221,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 254630,
-      "media_type": "tv",
-      "title": "12 12 12",
-      "original_title": "12 12 12",
-      "year": 2026,
-      "overview": "Loupež se plánuje 12 měsíců, probíhá 12 hodin a zloděje, kterého nechytí do 12 dní, už nechytí nikdy. Ve třech strhujících časových rovinách se střetávají agent FBI a lupič z povolání a po celé Evropě rozehrávají smrtící hru na kočku a myš.",
-      "vote_average": 6.2,
-      "poster_path": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "backdrop_path": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-      "genres": [
-        "Akční a dobrodružný",
-        "Krimi",
-        "Drama"
-      ],
-      "categories": [
-        "tv_trending"
-      ],
-      "quality": "CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 287903,
       "media_type": "movie",
       "title": "Krampus: Táhni k čertu",
@@ -5526,27 +5239,6 @@
         "movies_horror"
       ],
       "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
-      "id": 841,
-      "media_type": "movie",
-      "title": "Duna",
-      "original_title": "Dune",
-      "year": 1984,
-      "overview": "Film, jenž produkovala Raffaella De Laurentiis (dcera Dino De Laurentiise a herečky Silvany Manganové), je založen na sci-fi literární předloze, románu Franka Herberta o válce vládců různých planet v roce 10191. V roce 10191 se vládce vesmíru snaží získat kontrolu nad substancí umožňující cestování kosmickým prostorem. Tato látka se vyskytuje pouze na Pouštní planetě. Tamní obyvatelé pod vedením svého spasitele Paula Atreida se snaží od vládce osvobodit.",
-      "vote_average": 6.2,
-      "poster_path": "/9oeHKkSkPznIhlq7xDdDzcrh6ne.jpg",
-      "backdrop_path": "/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-      "genres": [
-        "Akční",
-        "Sci-Fi",
-        "Dobrodružný"
-      ],
-      "categories": [
-        "movies_scifi"
-      ],
-      "quality": "4K CZ",
       "has_cz_dubbing": true
     },
     {
@@ -5591,26 +5283,6 @@
       "has_cz_dubbing": true
     },
     {
-      "id": 1213643,
-      "media_type": "movie",
-      "title": "Killing Castro",
-      "original_title": "Killing Castro",
-      "year": 2026,
-      "overview": "",
-      "vote_average": 5.8,
-      "poster_path": "/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "backdrop_path": "/nsmQDtAYtpICyaTR7cglWXHL4eZ.jpg",
-      "genres": [
-        "Drama",
-        "Historický"
-      ],
-      "categories": [
-        "movies_trending"
-      ],
-      "quality": "720p",
-      "has_cz_dubbing": false
-    },
-    {
       "id": 1228834,
       "media_type": "movie",
       "title": "The Fix",
@@ -5650,33 +5322,13 @@
       "has_cz_dubbing": false
     },
     {
-      "id": 9714,
-      "media_type": "movie",
-      "title": "Sám doma 3",
-      "original_title": "Home Alone 3",
-      "year": 1997,
-      "overview": "Osud celého lidstva právě visí na velmi tenounkém vlásku, ale naštěstí se temné síly zla ještě nesetkali se svým nejhorším protivníkem – osmiletým Alexem! Ten má, aniž to ovšem tuší, ve svém autíčku krytý počítačový čip, který je nutný k aktivaci zločineckých zbraní. Zatímco teroristické špičky s chystají k loupežnému útoku, opuštěný Alex si hoví v pohodlném bytě na okraji Chicaga a je pevně odhodlán i připraven svůj klid ubránit za každou cenu!",
-      "vote_average": 5.3,
-      "poster_path": "/mHNKnWbYyo54mvRBq1bRIdxTWc0.jpg",
-      "backdrop_path": "/oHsiqHajO9v8YTuonvcMCkxtpSq.jpg",
-      "genres": [
-        "Komedie",
-        "Rodinný"
-      ],
-      "categories": [
-        "movies_comedy"
-      ],
-      "quality": "1080p CZ",
-      "has_cz_dubbing": true
-    },
-    {
       "id": 1620334,
       "media_type": "movie",
       "title": "Pomsta",
       "original_title": "Zemsta",
       "year": 2026,
       "overview": "Detektivní agentura vedená ženami pomáhá lidem, kteří obviňují své partnery z nevěry.",
-      "vote_average": 4.6,
+      "vote_average": 5.0,
       "poster_path": "/ztldH9GR4W9gnddTWnbf0lwPCb5.jpg",
       "backdrop_path": "/9yYJleNiTZYsdFkHh9pV1EK3DhO.jpg",
       "genres": [
